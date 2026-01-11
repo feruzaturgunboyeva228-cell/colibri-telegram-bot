@@ -1,0 +1,15 @@
+# Colibri Catering Telegram Bot
+
+This Telegram bot allows users to:
+
+- Receive daily menu at 9:00 AM automatically
+- Place orders (location, phone, quantity, meal choice, extras)
+- Choose payment type (card or cash)
+- Provide feedback and suggestions
+- Admin receives order details in a private group
+
+## Setup Instructions
+
+1. Create `.env` file with your bot token and OpenAI API key.
+2. Install dependencies:
+  
